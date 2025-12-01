@@ -16,6 +16,7 @@ Arduino IDE 2.3.6
 ### App version
 
 App_V1 - basic app, wi-fi connection, current time, openweather connection
+App_V2 - one screen, wi-fi, current date and time, forecast
 
 
 ### Bugs solving
